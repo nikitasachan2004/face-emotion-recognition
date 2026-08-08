@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Model weights (large binary files)
+models/*.h5
+models/*.pb
+models/emotion_model_savedmodel/
+
+# Logs
+logs/
+*.log
+
+# Data (raw dataset — do not commit)
+Data/raw/
+data/raw/
+
+# Reports / plots (generated artifacts)
+reports/plots/
+emotion_reports/plots/
+
+# IDE
+.vscode/
+.idea/
+
+# Keras cache
+~/.keras/
+
+# Temp files
+*.tmp
+*.bak
+uploaded_streamlit_image.png
+demo_streamlit_image.png

@@ -27,7 +27,11 @@ ENV/
 # Model weights (large binary files)
 models/*.h5
 models/*.pb
+models/*.keras
 models/emotion_model_savedmodel/
+emotion_models/*.h5
+emotion_models/*.keras
+emotion_models/*.pb
 
 # Logs
 logs/
